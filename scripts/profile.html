@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dr. Nitin K. Khedkar — Profile</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 10mm 13mm 10mm 13mm;
+      }
+
+      :root {
+        --royal: #0b3d91;
+        --royal-deep: #072a68;
+        --gold: #f5a623;
+        --gold-soft: #fff3dc;
+        --ink: #0b1730;
+        --muted: #4e5e78;
+        --line: #dbe2ee;
+        --cream: #faf8f3;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        color: var(--ink);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 8.9pt;
+        line-height: 1.42;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .header {
+        position: relative;
+        overflow: hidden;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #07142e 0%, #0b3d91 62%, #0a2f73 100%);
+        color: #ffffff;
+        padding: 15px 20px 14px 24px;
+        margin-bottom: 9px;
+      }
+
+      .header::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 7px;
+        background: linear-gradient(180deg, var(--gold), #2e67c8);
+      }
+
+      .header::after {
+        content: "";
+        position: absolute;
+        right: -58px;
+        top: -78px;
+        width: 230px;
+        height: 230px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .header-inner {
+        position: relative;
+        z-index: 1;
+      }
+
+      .eyebrow {
+        font-size: 7.4pt;
+        font-weight: 700;
+        letter-spacing: 1.7px;
+        text-transform: uppercase;
+        color: #ffd58a;
+      }
+
+      h1 {
+        margin: 3px 0 2px;
+        font-size: 25pt;
+        line-height: 1.05;
+        letter-spacing: -0.7px;
+        font-weight: 800;
+      }
+
+      .roles {
+        font-size: 10.2pt;
+        font-weight: 600;
+        line-height: 1.36;
+        color: #ffffff;
+        margin-top: 4px;
+      }
+
+      .roles span {
+        display: block;
+      }
+
+      .tagline {
+        margin-top: 7px;
+        padding-top: 7px;
+        border-top: 1px solid rgba(255, 255, 255, 0.18);
+        font-size: 9pt;
+        color: #dbeafe;
+      }
+
+      .contact-line {
+        margin-top: 4px;
+        font-size: 8.6pt;
+        color: #bfdbfe;
+      }
+
+      .contact-line strong {
+        color: #ffd58a;
+        font-weight: 700;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 6px;
+        margin-bottom: 8px;
+      }
+
+      .stat {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--cream);
+        padding: 5px 4px 4px;
+        text-align: center;
+      }
+
+      .stat b {
+        display: block;
+        color: var(--royal);
+        font-size: 14pt;
+        line-height: 1.05;
+        letter-spacing: -0.3px;
+      }
+
+      .stat span {
+        display: block;
+        margin-top: 2px;
+        color: var(--muted);
+        font-size: 6.6pt;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        line-height: 1.2;
+      }
+
+      .section {
+        margin-top: 8px;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin: 0 0 4px;
+        break-after: avoid;
+        page-break-after: avoid;
+        color: var(--royal);
+        font-size: 9.2pt;
+        font-weight: 800;
+        letter-spacing: 1.3px;
+        text-transform: uppercase;
+      }
+
+      h2::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      p {
+        margin: 0 0 4px;
+      }
+
+      .lead {
+        color: var(--ink);
+        font-size: 9pt;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .role-block {
+        border-left: 3px solid var(--gold);
+        padding-left: 10px;
+        margin-bottom: 6px;
+        break-inside: avoid;
+      }
+
+      .role-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .role-head h3 {
+        margin: 0;
+        font-size: 10pt;
+        font-weight: 800;
+        color: var(--ink);
+      }
+
+      .period {
+        flex-shrink: 0;
+        border-radius: 999px;
+        background: var(--gold-soft);
+        color: #7a4a00;
+        font-size: 7.4pt;
+        font-weight: 800;
+        padding: 2px 7px;
+        white-space: nowrap;
+      }
+
+      .role-title {
+        margin: 1px 0 3px;
+        font-size: 8.9pt;
+        font-weight: 700;
+        color: var(--royal);
+      }
+
+      .sub-role {
+        margin: 1px 0 0;
+        font-size: 8.9pt;
+        font-weight: 700;
+        color: var(--royal);
+        line-height: 1.4;
+      }
+
+      ul {
+        margin: 2px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      li {
+        position: relative;
+        padding-left: 10px;
+        margin-bottom: 1.6px;
+        color: var(--muted);
+      }
+
+      li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.55em;
+        width: 4px;
+        height: 4px;
+        border-radius: 50%;
+        background: var(--gold);
+      }
+
+      li strong {
+        color: var(--ink);
+        font-weight: 700;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 7px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        background: #ffffff;
+        padding: 6px 9px;
+        break-inside: avoid;
+      }
+
+      .card h3 {
+        margin: 0 0 2px;
+        font-size: 9.2pt;
+        font-weight: 800;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+
+      .card p {
+        color: var(--muted);
+        font-size: 8.5pt;
+        line-height: 1.42;
+        margin: 0;
+      }
+
+      .card .big {
+        display: block;
+        color: var(--royal);
+        font-size: 14pt;
+        font-weight: 800;
+        letter-spacing: -0.3px;
+        line-height: 1.1;
+        margin-bottom: 1px;
+      }
+
+      .feature {
+        border-radius: 9px;
+        background: linear-gradient(135deg, #0b3d91 0%, #072a68 100%);
+        color: #ffffff;
+        padding: 8px 10px;
+        break-inside: avoid;
+      }
+
+      .feature h3 {
+        color: #ffffff;
+      }
+
+      .feature p,
+      .feature li {
+        color: #dbeafe;
+      }
+
+      .feature .big {
+        color: #ffd58a;
+      }
+
+      .feature li::before {
+        background: #ffd58a;
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        margin-top: 3px;
+      }
+
+      .pill {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--cream);
+        padding: 1.5px 7px;
+        font-size: 7.6pt;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .pill.gold {
+        border-color: #f2cf8e;
+        background: var(--gold-soft);
+        color: #7a4a00;
+      }
+
+      .education-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 7px 10px;
+        break-inside: avoid;
+      }
+
+      .education-row strong {
+        display: block;
+        font-size: 9.4pt;
+        color: var(--ink);
+      }
+
+      .education-row span {
+        display: block;
+        font-size: 8.5pt;
+        color: var(--muted);
+      }
+
+      .year-badge {
+        flex-shrink: 0;
+        align-self: center;
+        border-radius: 999px;
+        background: var(--royal);
+        color: #ffffff !important;
+        font-size: 8pt !important;
+        font-weight: 800;
+        padding: 2px 8px;
+      }
+
+      .two-col-list {
+        columns: 2;
+        column-gap: 16px;
+      }
+
+      .two-col-list li {
+        break-inside: avoid;
+      }
+
+      .footer-note {
+        margin-top: 9px;
+        border-top: 1px solid var(--line);
+        padding-top: 5px;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        color: var(--muted);
+        font-size: 7.8pt;
+      }
+
+      .footer-note strong {
+        color: var(--royal);
+      }
+
+      .keep {
+        break-inside: avoid;
+      }
+
+      .page-break {
+        break-before: page;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <div class="eyebrow">Profile · MIT World Peace University, Pune</div>
+        <h1>Dr. Nitin K. Khedkar</h1>
+        <div class="roles">
+          <span>Dean – Integrated Education &amp; Upskilling</span>
+          <span>Director – School of Polytechnic</span>
+        </div>
+        <div class="tagline">Academic leader shaping integrated, industry-ready education</div>
+        <div class="contact-line">
+          <strong>nkkhedkar@gmail.com</strong> &nbsp;·&nbsp; WhatsApp
+          <strong>+91 98508 28260</strong> &nbsp;·&nbsp; MIT-WPU, Kothrud, Pune
+        </div>
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Career at a glance">
+      <div class="stat"><b>26+</b><span>Years of Experience</span></div>
+      <div class="stat"><b>70</b><span>Research Papers</span></div>
+      <div class="stat"><b>8</b><span>Patents</span></div>
+      <div class="stat"><b>200+</b><span>Industry Conclaves</span></div>
+      <div class="stat"><b>90+</b><span>MoUs</span></div>
+      <div class="stat"><b>2</b><span>Books</span></div>
+    </section>
+
+    <section class="section">
+      <h2>Profile</h2>
+      <p class="lead">
+        Academic leader, educator and researcher with over 26 years of academic experience and one
+        year of industrial exposure. His work spans engineering education, advanced manufacturing,
+        product design, research and innovation, institutional quality systems, and
+        industry–academia partnerships.
+      </p>
+      <p class="muted">
+        He combines academic leadership with a strong focus on applied learning, employability,
+        interdisciplinary curriculum development and translational research.
+      </p>
+      <div class="pill-row">
+        <span class="pill">Engineering Education</span>
+        <span class="pill">Advanced Manufacturing</span>
+        <span class="pill">Product Design</span>
+        <span class="pill">Research &amp; Innovation</span>
+        <span class="pill">Institutional Quality Systems</span>
+        <span class="pill">Industry–Academia Partnerships</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Current Role</h2>
+      <div class="role-block">
+        <div class="role-head">
+          <h3>MIT World Peace University (MIT-WPU), Pune</h3>
+          <span class="period">Jun 2025 – Present</span>
+        </div>
+        <p class="role-title">
+          Dean – Integrated Education &amp; Upskilling · Director – School of Polytechnic
+        </p>
+        <ul>
+          <li>
+            Leads development of a <strong>six-year integrated Diploma-to-Degree framework</strong>,
+            creating progression pathways from Grade 10 to diploma and degree programmes, aligned
+            with the objectives of <strong>NEP 2020</strong>.
+          </li>
+          <li>
+            Oversees academic governance, curriculum enhancement, admissions, quality assurance,
+            industry engagement, faculty development and institutional development.
+          </li>
+          <li>
+            Promotes emerging areas including <strong>AI, Data Science, Automation and Industry
+            4.0</strong>.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Experience</h2>
+      <div class="role-block">
+        <div class="role-head">
+          <h3>Symbiosis International University (SIU), Pune</h3>
+          <span class="period">Aug 2006 – May 2025</span>
+        </div>
+        <p class="sub-role">
+          Deputy Director (Administration) &amp; Professor, Mechanical Engineering — Symbiosis
+          Institute of Technology (SIT)
+        </p>
+        <p class="sub-role">
+          Associate Professor &amp; Head, Product Design — Symbiosis Institute of Design (SID)
+        </p>
+        <ul>
+          <li>
+            Part of the SIT leadership team from its formative years, contributing to
+            institutional growth and academic development.
+          </li>
+          <li>
+            Conceived and established the Product Design Department at SID, and contributed to
+            programme and curriculum development.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section keep">
+      <h2>Education</h2>
+      <div class="grid-2">
+        <div class="education-row">
+          <div>
+            <strong>Ph.D. in Mechanical Engineering</strong>
+            <span>Symbiosis International University</span>
+          </div>
+          <span class="year-badge">2016</span>
+        </div>
+        <div class="education-row">
+          <div>
+            <strong>M.Tech. / M.E. in Production Engineering</strong>
+            <span>College of Engineering, Pune (COEP)</span>
+          </div>
+          <span class="year-badge">2001</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Flagship Achievements</h2>
+      <div class="feature">
+        <span class="big">₹30 crore</span>
+        <h3>Bajaj Engineering Skills Training (BEST) Centre of Excellence</h3>
+        <p>
+          Conceptualised and led the establishment of a ₹30-crore Centre of Excellence in
+          collaboration with Bajaj Auto Ltd. Planned and implemented in four months — including
+          curriculum, laboratories, equipment, infrastructure and operations. 240 students trained,
+          with 100% placement reported.
+        </p>
+        <div class="pill-row">
+          <span class="pill gold" style="border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.1); color: #ffd58a;">₹30 Cr CoE</span>
+          <span class="pill gold" style="border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.1); color: #ffd58a;">Set up in 4 months</span>
+          <span class="pill gold" style="border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.1); color: #ffd58a;">240 students trained</span>
+          <span class="pill gold" style="border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.1); color: #ffd58a;">100% placement</span>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top: 7px;">
+        <div class="card">
+          <h3>Advanced Manufacturing Technology Lab at SIT</h3>
+          <p>
+            Developed the Advanced Manufacturing Technology Laboratory at SIT, with facilities in
+            non-conventional machining, advanced machining and digital manufacturing. Contributed to
+            the 5G Lab, Makers Lab and AICTE IDEA Lab, including ₹55 lakh in AICTE IDEA Lab
+            funding.
+          </p>
+        </div>
+        <div class="card">
+          <h3>PARAM SHAVAK Supercomputer</h3>
+          <p>
+            Facilitated acquisition of the PARAM SHAVAK supercomputer through an in-kind
+            sponsorship from C-DAC, strengthening capabilities for computational research, advanced
+            simulations and interdisciplinary innovation.
+          </p>
+        </div>
+        <div class="card">
+          <h3>M.Tech. in Automotive Technology with ARAI</h3>
+          <p>
+            Designed an industry-relevant postgraduate programme in collaboration with ARAI, with a
+            focus on electric vehicles and sustainable mobility.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Mandatory B.Tech. Internship at SIT</h3>
+          <p>
+            Initiated a six-month mandatory B.Tech. internship at SIT to give students
+            industry-linked, experiential learning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Research &amp; Innovation</h2>
+      <div class="grid-2">
+        <div class="card">
+          <span class="big">₹50 lakh</span>
+          <h3>AI/ML for Aerospace Component Analysis</h3>
+          <p>
+            DRDO-supported research project involving digitisation and analysis of rocket-motor NDT
+            X-ray images, and multi-criteria analysis to improve rocket-motor burning efficiency.
+          </p>
+        </div>
+        <div class="card">
+          <span class="big">~₹24 lakh</span>
+          <h3>Three SIU-funded Research Projects</h3>
+          <p>
+            Completed three Symbiosis International University-funded projects covering
+            manufacturing optimisation, materials testing and industrial process automation.
+          </p>
+        </div>
+        <div class="card">
+          <span class="big">70 papers</span>
+          <h3>Publications</h3>
+          <p>
+            Authored and co-authored 70 research papers in SCI, Scopus and Elsevier-indexed
+            journals and conferences, including six journal papers published in 2026. Research
+            spans additive manufacturing, EDM, materials, composites, machine learning and
+            engineering design.
+          </p>
+        </div>
+        <div class="card">
+          <span class="big">8 patents</span>
+          <h3>Patents &amp; Mentoring</h3>
+          <p>
+            1 patent granted and 4 under examination, focused largely on medical instrumentation
+            and assistive devices. Mentored an institutional patent development programme that
+            supported the filing of 52 patents in one month.
+          </p>
+        </div>
+      </div>
+      <div class="pill-row" style="margin-top: 6px;">
+        <span class="pill">Additive Manufacturing</span>
+        <span class="pill">EDM</span>
+        <span class="pill">Non-conventional Machining</span>
+        <span class="pill">Materials &amp; Composites</span>
+        <span class="pill">Robotics</span>
+        <span class="pill">Manufacturing Automation</span>
+        <span class="pill">AI/ML Engineering Diagnostics</span>
+        <span class="pill">Digital Twins</span>
+      </div>
+    </section>
+
+    <section class="section keep">
+      <h2>Books</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Reimagining Higher Education for Sustainable Societies: A Transdisciplinary University</h3>
+          <p>
+            Explores the future-ready university, and the responsibilities, capabilities and
+            preparedness its stakeholders need to contribute to sustainable societies.
+          </p>
+        </div>
+        <div class="card">
+          <h3>KG to PG</h3>
+          <p>
+            A guidance-oriented book that helps Gen Z learners make informed choices throughout
+            their educational journey — selecting suitable academic pathways and making considered
+            career decisions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Academic Leadership &amp; Administration</h2>
+      <ul class="two-col-list">
+        <li>
+          <strong>NAAC:</strong> contributed to all three accreditation cycles and to SIU&rsquo;s
+          A++ accreditation outcome; Head of the Quality Improvement Cell at SIT and member of the
+          SIU Internal Quality Assurance Cell.
+        </li>
+        <li>
+          <strong>NBA:</strong> coordinated accreditation for four engineering departments,
+          including six-year accreditation for Mechanical Engineering in the first attempt.
+        </li>
+        <li>
+          <strong>AICTE:</strong> contributed to approvals, documentation, audits and compliance;
+          secured AICTE IDEA Lab funding of ₹55 lakh.
+        </li>
+        <li>
+          <strong>Rankings:</strong> led data collection and validation for NIRF submissions;
+          supported QS, THE and national media ranking processes.
+        </li>
+        <li>
+          <strong>NEP 2020:</strong> led implementation at SIT covering CBCS, Honours and Minors,
+          multidisciplinary curricula, and multiple entry and exit options.
+        </li>
+        <li>
+          <strong>Governance:</strong> contributed to the Board of Studies, Academic Council,
+          Examination Board, IPR, Admissions, Vigilance and internal quality audit committees.
+        </li>
+        <li>
+          <strong>Capacity building:</strong> organised two AICTE-sponsored ATAL Faculty
+          Development Programmes on emerging technologies.
+        </li>
+        <li>
+          <strong>Industry engagement:</strong> facilitated 200+ industry conclaves and
+          established 90+ MoUs.
+        </li>
+      </ul>
+    </section>
+
+    <section class="section keep">
+      <h2>Teaching Philosophy &amp; Professional Memberships</h2>
+      <p class="muted" style="margin-bottom: 4px;">
+        <strong style="color: var(--ink);">Teaching philosophy:</strong> outcome-based education,
+        project-based learning, active pedagogy, multidisciplinary learning and industry-linked
+        academic experiences.
+      </p>
+      <div class="pill-row">
+        <span class="pill">SAE India</span>
+        <span class="pill">The Institution of Engineers (India)</span>
+        <span class="pill">ADI</span>
+        <span class="pill">ISTE</span>
+        <span class="pill">IEEE Robotics &amp; Automation Society</span>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      <span><strong>Dr. Nitin K. Khedkar</strong> · MIT-WPU, Kothrud, Pune, Maharashtra</span>
+      <span>nkkhedkar@gmail.com · WhatsApp +91 98508 28260</span>
+    </div>
+  </body>
+</html>
