@@ -131,7 +131,7 @@ export function Hero() {
           initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.94 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-          className="relative mx-auto w-full max-w-[300px] px-2 pb-7 pt-4 sm:max-w-[380px] sm:px-6 lg:max-w-[430px]"
+          className="relative mx-auto w-full max-w-[300px] sm:max-w-[380px] lg:max-w-[420px]"
         >
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
             <div className="absolute left-1/2 top-1/2 h-[108%] w-[108%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(46,103,200,0.28)_0%,rgba(46,103,200,0.08)_45%,transparent_70%)] blur-2xl dark:bg-[radial-gradient(circle,rgba(46,103,200,0.4)_0%,rgba(46,103,200,0.12)_45%,transparent_70%)]" />
@@ -159,11 +159,14 @@ export function Hero() {
               />
             </div>
 
-            <div className="animate-float-soft absolute -left-2 top-3 z-20 flex items-center gap-2.5 rounded-2xl border border-line bg-card/95 px-3 py-2.5 shadow-soft backdrop-blur sm:-left-5 sm:top-8 sm:px-4 sm:py-3">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-royal text-gold-light">
+          </div>
+
+          <div className="relative z-20 -mt-12 grid grid-cols-2 gap-2.5 px-1 sm:-mt-14 sm:gap-3.5 sm:px-3">
+            <div className="animate-float-soft flex items-center justify-center gap-2.5 rounded-2xl border border-line bg-card/95 px-3 py-3 shadow-soft backdrop-blur sm:justify-start sm:gap-3 sm:px-4">
+              <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-royal text-gold-light lg:flex">
                 <Sparkles className="h-[18px] w-[18px]" aria-hidden="true" />
               </span>
-              <span>
+              <span className="min-w-0">
                 <span className="block font-display text-lg font-extrabold leading-none text-foreground">
                   {yearsStat.value}
                   {yearsStat.suffix}
@@ -174,15 +177,15 @@ export function Hero() {
               </span>
             </div>
 
-            <div className="animate-float-delayed absolute -bottom-1 right-0 z-20 flex items-center gap-2.5 rounded-2xl border border-line bg-card/95 px-3 py-2.5 shadow-soft backdrop-blur sm:-right-3 sm:bottom-3 sm:px-4 sm:py-3">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-accent-text">
+            <div className="animate-float-delayed flex items-center justify-center gap-2.5 rounded-2xl border border-line bg-card/95 px-3 py-3 shadow-soft backdrop-blur sm:justify-start sm:gap-3 sm:px-4">
+              <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gold/15 text-accent-text lg:flex">
                 <GraduationCap className="h-[18px] w-[18px]" aria-hidden="true" />
               </span>
-              <span>
-                <span className="block text-[10.5px] font-bold uppercase tracking-[0.14em] text-accent-text">
+              <span className="min-w-0">
+                <span className="block text-[10.5px] font-bold uppercase leading-tight tracking-[0.08em] text-accent-text sm:text-[11px]">
                   Dean &amp; Director
                 </span>
-                <span className="mt-0.5 block text-[11.5px] font-semibold text-foreground">
+                <span className="mt-0.5 block text-[11.5px] font-semibold leading-tight text-foreground sm:text-xs">
                   MIT-WPU, Pune
                 </span>
               </span>

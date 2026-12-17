@@ -112,8 +112,12 @@ export function Contact() {
                     rel="noopener noreferrer"
                     className="mt-1 break-words font-display text-[15px] font-bold text-foreground transition-colors hover:text-brand"
                   >
-                    linkedin.com/in/your-profile
-                    <span className="sr-only"> (placeholder, opens in a new tab)</span>
+                    {contact.linkedinUrl.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+                    <span className="sr-only">
+                      {contact.linkedinIsPlaceholder
+                        ? " (placeholder, opens in a new tab)"
+                        : " (opens in a new tab)"}
+                    </span>
                   </a>
                   {contact.linkedinIsPlaceholder ? (
                     <p className="mt-1.5 text-xs leading-relaxed text-muted">

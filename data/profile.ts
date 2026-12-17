@@ -110,7 +110,6 @@ export interface Profile {
     /** PLACEHOLDER: replace with the real email address. */
     email: string;
     emailIsPlaceholder: boolean;
-    /** PLACEHOLDER: replace with the real LinkedIn profile URL. */
     linkedinUrl: string;
     linkedinIsPlaceholder: boolean;
     phoneDisplay: string;
@@ -227,7 +226,7 @@ export const profile: Profile = {
       "For more than 26 years, Dr. Khedkar has connected engineering education with industry, research and innovation — building future-ready programmes and mentoring the next generation of engineers.",
     experienceLine: "26+ years in academia · 1 year in industry",
     location: "Pune, Maharashtra, India",
-    photo: "/images/portrait.jpg",
+    photo: "/images/dr-nitin-khedkar.jpg",
     photoAlt:
       "Portrait of Dr. Nitin K. Khedkar, Dean – Integrated Education & Upskilling and Director – School of Polytechnic, MIT-WPU Pune",
     logo: "/images/mit-wpu-logo.png",
@@ -238,8 +237,8 @@ export const profile: Profile = {
   contact: {
     email: "nkkhedkar@gmail.com",
     emailIsPlaceholder: false,
-    linkedinUrl: "https://www.linkedin.com/in/your-profile",
-    linkedinIsPlaceholder: true,
+    linkedinUrl: "https://www.linkedin.com/in/dr-nitin-khedkar-47a7b129",
+    linkedinIsPlaceholder: false,
     phoneDisplay: "+91 98508 28260",
     phoneRaw: "+919850828260",
     whatsappNumber: "919850828260",
@@ -436,24 +435,22 @@ export const profile: Profile = {
 
   books: [
     {
-      title: "Reimagining Higher Education for Sustainable Societies",
-      subtitle: "A Transdisciplinary University",
+      title: "The Transdisciplinary University",
+      subtitle: "Reimagining Higher Education for Sustainable Societies",
       description:
         "Explores the future-ready university, and the responsibilities, capabilities and preparedness its stakeholders need to contribute to sustainable societies.",
       tag: "Higher Education",
       theme: "royal",
-      // PLACEHOLDER: add a cover at /public/images/books/ and put its path here.
-      coverImage: null,
+      coverImage: "/images/books/the-transdisciplinary-university.jpg",
     },
     {
       title: "KG to PG",
-      subtitle: "A guidance book for Gen Z learners",
+      subtitle: "A Lifelong Learning Blueprint",
       description:
         "A guidance-oriented book that helps Gen Z learners make informed choices throughout their educational journey — selecting suitable academic pathways and making considered career decisions.",
       tag: "Career Guidance",
       theme: "gold",
-      // PLACEHOLDER: add a cover at /public/images/books/ and put its path here.
-      coverImage: null,
+      coverImage: "/images/books/kg-to-pg.jpg",
     },
   ],
 

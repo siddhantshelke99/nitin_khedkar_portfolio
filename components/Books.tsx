@@ -19,7 +19,7 @@ export function Books() {
               <span className="text-brand">every learner</span>
             </span>
           }
-          description="Two books: one on the future-ready, transdisciplinary university; one to help Gen Z learners choose their path with confidence."
+          description="Two books: The Transdisciplinary University, on reimagining higher education for sustainable societies, and KG to PG, a lifelong learning blueprint from school to postgraduate study."
         />
 
         <div className="mt-12 grid gap-5 lg:grid-cols-2 lg:gap-6">

@@ -32,23 +32,19 @@ All written content lives in **`data/profile.ts`**. Update that file to change:
 - Education, experience timeline, achievements, research, books, leadership, teaching philosophy and memberships
 - Contact details and WhatsApp number
 
-The contact email is set to **nkkhedkar@gmail.com**.
+The contact email is set to **nkkhedkar@gmail.com** and the LinkedIn profile to **https://www.linkedin.com/in/dr-nitin-khedkar-47a7b129**. Both books use their real cover images from `public/images/books/`.
 
-### Placeholders to replace before launch
+### Remaining placeholder
 
 | Item | Where | Current placeholder |
 | --- | --- | --- |
-| LinkedIn URL | `profile.contact.linkedinUrl` | `https://www.linkedin.com/in/your-profile` |
-| Book covers | `profile.books[].coverImage` | `null` (styled CSS cover with "Cover placeholder") |
 | Live domain | `NEXT_PUBLIC_SITE_URL` env var | `https://drnitinkhedkar.vercel.app` |
 
-Placeholders are also marked in the UI (the LinkedIn card and footer show **(placeholder)**; book covers show **Cover placeholder**).
+Book covers live in `public/images/books/` (`the-transdisciplinary-university.jpg`, `kg-to-pg.jpg`, 2:3 aspect ratio) and are set in `profile.books[].coverImage`. If a `coverImage` is `null`, the card shows a styled **Cover placeholder** instead.
 
-To add real book covers, put images in `public/images/books/` (for example `reimagining-higher-education.jpg`, 2:3 aspect ratio) and set `coverImage` to `/images/books/reimagining-higher-education.jpg`.
+The images in `public/images/` are:
 
-The images in `public/images/` were prepared from the supplied university profile card:
-
-- `portrait.jpg` — square crop inside the blue ring; the site adds the circular frame and ring in CSS.
+- `dr-nitin-khedkar.jpg` — the supplied square portrait of Dr. Khedkar; the site adds the circular frame and ring in CSS.
 - `mit-wpu-logo.png` — transparent-background logo for the navbar and footer.
 
 ## WhatsApp contact
@@ -88,7 +84,7 @@ To update it:
   "file://$PWD/scripts/profile.html"
 ```
 
-The PDF includes the email address **nkkhedkar@gmail.com**. It leaves out the LinkedIn placeholder URL; add the real URL to `scripts/profile.html` and regenerate when it is available.
+The PDF includes the email address **nkkhedkar@gmail.com**, the LinkedIn profile **linkedin.com/in/dr-nitin-khedkar-47a7b129** and the current book titles.
 
 ## Project structure
 
@@ -103,14 +99,14 @@ app/
   icon.png, favicon.ico Favicon assets
 components/
   Navbar.tsx            Sticky glass navbar, scroll progress, active section, theme toggle, mobile menu
-  Hero.tsx              Headline, photo, CTAs, floating highlight cards
+  Hero.tsx              Headline, photo, CTAs, highlight cards below the photo
   StatsCounter.tsx      Animated count-up stats bar
   About.tsx             Profile, current role, six-year Diploma-to-Degree framework
   Education.tsx         Qualification cards
   Experience.tsx / Timeline.tsx   Vertical career timeline
   Achievements.tsx / AchievementCard.tsx   Flagship achievement bento cards
   ResearchSection.tsx   Research interests, DRDO project, publications, patents
-  Books.tsx / BookCard.tsx         Book cards with cover placeholders
+  Books.tsx / BookCard.tsx         Book cards with real cover images
   Leadership.tsx        Academic leadership and administration grid
   TeachingPhilosophy.tsx Teaching pillars
   Memberships.tsx       Professional memberships
@@ -126,7 +122,7 @@ public/
   images/               Portrait and MIT-WPU logo
   Dr-Nitin-Khedkar-Profile.pdf
 scripts/
-  prepare_assets.py     Creates portrait, logo and favicon from the profile card
+  prepare_assets.py     Creates the logo and favicons from the profile card
   profile.html          Print source for the profile PDF
 ```
 
@@ -166,7 +162,7 @@ vercel --prod          # production deployment
 ## After deployment checklist
 
 - Set or confirm `NEXT_PUBLIC_SITE_URL` so canonical, Open Graph, sitemap and robots URLs use the real domain.
-- Replace the LinkedIn placeholder URL in `data/profile.ts`.
-- Add real book cover images and regenerate the PDF if needed.
+- Confirm the contact details and book covers in `data/profile.ts` if they change.
+- Regenerate the PDF when profile content changes.
 - Submit `https://your-domain/sitemap.xml` in Google Search Console.
 - Run a Lighthouse audit on the live URL.
